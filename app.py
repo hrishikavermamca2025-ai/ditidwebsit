@@ -13,5 +13,7 @@ def create_app():
 
     @app.route('/health', methods=['GET'])
     def health():
-        return "healthy"
+    	return "healthy"
+
+    return app
 
